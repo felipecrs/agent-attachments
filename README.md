@@ -21,11 +21,13 @@ You need [`gh`](https://cli.github.com) 2.99 or later, logged in.
    gh issue create -R "$(gh api user --jq .login)/agent-attachments" --title Uploads --body "Uploads used in other repositories. Don't close this issue or delete its comments."
    ```
 
-3. Add the instructions below to your agent's global instructions, such as `~/.claude/CLAUDE.md` for Claude Code or `~/.codex/AGENTS.md` for Codex.
+3. Add the [instructions for your agent](#instructions-for-your-agent) to your agent's global instructions.
 
 Your fork is public, so everything uploaded to it is too. The instructions keep agents from using it for private repositories.
 
 ## Instructions for your agent
+
+Append this to the global instructions file of each agent you use: `~/.claude/CLAUDE.md` for Claude Code, `~/.codex/AGENTS.md` for Codex. Create the file if it doesn't exist.
 
 ````markdown
 ## Images and videos in GitHub issues and pull requests
